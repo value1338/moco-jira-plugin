@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.6 — 2026-12-04
+
+- In classic appearance, expand long descriptions and subtask lists by default, preserve manual collapse, and visually group comments. Preserve native subtask cell dimensions and remove the fade over the last visible priority.
+- For incomplete Jira mappings, offer the validated last project/service pair supplied by MOCO for the same ticket.
+
 ## 3.0.5 — 2026-12-04
 
 - Compact the issue details sidebar, including field rows, status controls and collapsible sections, when classic appearance is enabled. Narrow panes keep labels above the values.
