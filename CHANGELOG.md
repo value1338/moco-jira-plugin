@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.5 — 2026-12-04
+
+- Compact the issue details sidebar, including field rows, status controls and collapsible sections, when classic appearance is enabled. Narrow panes keep labels above the values.
+
 ## 3.0.4 — 2026-12-04
 
 - Add an optional classic Jira appearance with classic colors and compact issue rows. The profile-local switch is off by default and updates open Jira tabs.

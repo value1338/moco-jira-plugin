@@ -4,7 +4,9 @@
 
 MOCO-Zeiterfassung direkt am Jira-Ticket – mit der richtigen Leistung auch beim **ersten** Start. Ein unabhängiger Fork von [MOCO Zeiterfassung](https://github.com/everii-Group/mocoapp-browser-extension), bereitgestellt von Riccardo Reichle.
 
-**Version 3.0.4** erkennt Jira-Tickets unter `/jira/browse/KEY` und `/browse/KEY`. In den Einstellungen kannst du das numerische Zuordnungsfeld nach Namen auswählen. Die jeweils von Google freigegebene Version findest du im [Chrome Web Store](https://chromewebstore.google.com/detail/dddmgcfghhfpdhlfmclijiaenbjcolch).
+**Version 3.0.5** erkennt Jira-Tickets unter `/jira/browse/KEY` und `/browse/KEY`. In den Einstellungen kannst du das numerische Zuordnungsfeld nach Namen auswählen. Die jeweils von Google freigegebene Version findest du im [Chrome Web Store](https://chromewebstore.google.com/detail/dddmgcfghhfpdhlfmclijiaenbjcolch).
+
+In der klassischen Ansicht stehen Feldname und Wert im Detailbereich auf breiteren Seiten nebeneinander. Statusleiste und aufklappbare Abschnitte benötigen weniger Platz.
 
 Unter **Einstellungen → Darstellung → Klassische Jira-Ansicht** kannst du klassische Farben und kompaktere Ticketzeilen einschalten. Die Einstellung ist standardmäßig aus und gilt nur für die verbundene Jira-Seite im aktuellen Chrome-Profil.
 
@@ -81,7 +83,7 @@ Das AB3-Auge gehört zu diesem Fork. Ist das Original-Auge ebenfalls sichtbar, s
 
 ## Dateien und Sicherheit
 
-Dieses Repository enthält das fertige installierbare Plugin (`Chrome/` und `moco-jira-connector-3.0.4.zip`) sowie Anleitung, Datenschutz und Lizenz. Tests, Testdaten, Entwicklungsdateien und interne Prüfprotokolle werden hier nicht veröffentlicht. Der JavaScript-Code der Erweiterung ist im ausgelieferten Bundle enthalten. Das Plugin-ZIP enthält keine Tests oder Zugangsdaten.
+Dieses Repository enthält das fertige installierbare Plugin (`Chrome/` und `moco-jira-connector-3.0.5.zip`) sowie Anleitung, Datenschutz und Lizenz. Tests, Testdaten, Entwicklungsdateien und interne Prüfprotokolle werden hier nicht veröffentlicht. Der JavaScript-Code der Erweiterung ist im ausgelieferten Bundle enthalten. Das Plugin-ZIP enthält keine Tests oder Zugangsdaten.
 
 Manifest V3, lokal gebündelter Code, kein Remote-Code. Der persönliche MOCO-Schlüssel wird erst bei der Einrichtung im eigenen Browser eingegeben. Sicherheitsprüfungen können bekannte Probleme finden, aber keine vollständige Schwachstellenfreiheit garantieren. Bitte keine Schlüssel oder Kundendaten in Issues posten. [Sicher melden](SECURITY.md).
 
