@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.7 — 2026-12-04
+
+- In the optional classic view, align issue detail fields and use consistent text sizes and column spacing. Keep the epic icon before its key and move the parent link below the label when space is tight.
+- Add subtle borders around the description and the activity feed, with a shaded header for each comment.
+
 ## 3.0.6 — 2026-12-04
 
 - In classic appearance, expand long descriptions and subtask lists by default, preserve manual collapse, and visually group comments. Preserve native subtask cell dimensions and remove the fade over the last visible priority.
