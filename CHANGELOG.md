@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.4 — 2026-12-04
+
+- Add an optional classic Jira appearance with classic colors and compact issue rows. The profile-local switch is off by default and updates open Jira tabs.
+
 ## 3.0.3 — 2026-12-04
 
 - Recognize Jira Cloud ticket URLs under `/jira/browse/KEY` alongside existing `/browse/KEY` links, including comments and query parameters.
