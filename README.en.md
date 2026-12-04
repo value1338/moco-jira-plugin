@@ -4,7 +4,7 @@
 
 Track MOCO time from a Jira ticket, with the correct service selected **before the first booking**. An independent fork of [MOCO Zeiterfassung](https://github.com/everii-Group/mocoapp-browser-extension), provided by Riccardo Reichle.
 
-**Version: 3.0.2.** Fixes floating-eye and dialog conflicts when the original extension is installed alongside this fork. The version approved by Google is available in the [Chrome Web Store](https://chromewebstore.google.com/detail/dddmgcfghhfpdhlfmclijiaenbjcolch).
+**Version 3.0.3** recognizes Jira tickets under both `/jira/browse/KEY` and `/browse/KEY`. Settings let you select the numeric mapping field by name. The version approved by Google is available in the [Chrome Web Store](https://chromewebstore.google.com/detail/dddmgcfghhfpdhlfmclijiaenbjcolch).
 
 ## Why this fork?
 
@@ -39,7 +39,7 @@ The mapped service must belong to the mapped project and appear in the authentic
 
 1. Have a personal MOCO API key with booking access and an existing Jira Cloud browser session. The mapping field must already exist and contain correct IDs.
 2. Download and extract the plugin ZIP, open `chrome://extensions`, enable Developer mode and load the folder containing `manifest.json` unpacked. The repository contains the same files in `Chrome/`. The original extension can remain installed for comparison: our eye and dialog are isolated. Use one of the two controls for each booking.
-3. Open a Jira ticket and click the extension toolbar icon. Setup opens as an overlay. The actual tab origin is detected; exactly one numeric custom field containing “MOCO” in its name is preselected. Multiple candidates require selection; otherwise enter the field ID supplied by your Jira administrator.
+3. Open a Jira ticket and click the extension toolbar icon. Setup opens as an overlay. The actual tab origin is detected; exactly one numeric custom field containing “MOCO” in its name is preselected. The list shows each available numeric custom field by name and ID. With a Jira ticket open, choose “Felder laden” to refresh the list. An existing selection is preserved. You can also enter the ID manually.
 4. Enter your MOCO subdomain and **personal** MOCO API key (profile → integrations). Review and save. Chrome requests access to the two specific sites. No Jira API token is required.
 5. Reload an already open Jira tab if necessary. Open a Task, review customer/project/service, then explicitly start the timer or save a duration.
 
@@ -79,7 +79,7 @@ The AB3 eye belongs to this fork. When the original eye is also visible, ours ap
 
 ## Distribution and security
 
-This repository contains the ready-to-install extension (`Chrome/` and `moco-jira-connector-3.0.2.zip`), documentation, privacy policy and license. Tests, fixtures, development files and internal verification logs are not published here. The extension JavaScript is included in the shipped bundles. The plugin ZIP contains no tests or credentials.
+This repository contains the ready-to-install extension (`Chrome/` and `moco-jira-connector-3.0.3.zip`), documentation, privacy policy and license. Tests, fixtures, development files and internal verification logs are not published here. The extension JavaScript is included in the shipped bundles. The plugin ZIP contains no tests or credentials.
 
 Manifest V3, locally bundled code, no remotely executed code. Users enter their own personal MOCO key during setup in their own browser. Security checks find known issues; they cannot guarantee vulnerability-free software. Never post personal keys or customer data in public issues. [Report vulnerabilities privately](SECURITY.md).
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.0.3 — 2026-12-04
+
+- Recognize Jira Cloud ticket URLs under `/jira/browse/KEY` alongside existing `/browse/KEY` links, including comments and query parameters.
+- Offer all available numeric Jira custom fields by name and ID in settings, with a reload button and manual fallback.
+- Preserve the saved field ID and retain conservative automatic detection of a uniquely named numeric MOCO field.
+- No additional permissions; no changes to Jira fields or automatic bookings.
+
 ## 3.0.2 — 2026-10-26
 
 - Separate page roots, CSS classes and click handling from the original MOCO extension so neither eye or time dialog replaces the other.
