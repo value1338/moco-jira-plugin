@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.8 — 2026-12-08
+
+- Accept the prefilled Jira issue key as the required activity description when starting a timer. Keep the issue tag and preserve any additional comment.
+- Fit classic subtask tables to the available width and retain horizontal scrolling for narrow panes.
+
 ## 3.0.7 — 2026-12-04
 
 - In the optional classic view, align issue detail fields and use consistent text sizes and column spacing. Keep the epic icon before its key and move the parent link below the label when space is tight.

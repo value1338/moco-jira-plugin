@@ -4,7 +4,9 @@
 
 Track MOCO time from a Jira ticket, with the correct service selected **before the first booking**. An independent fork of [MOCO Zeiterfassung](https://github.com/everii-Group/mocoapp-browser-extension), provided by Riccardo Reichle.
 
-**Version 3.0.7** recognizes Jira tickets under both `/jira/browse/KEY` and `/browse/KEY`. Settings let you select the numeric mapping field by name. The version approved by Google is available in the [Chrome Web Store](https://chromewebstore.google.com/detail/dddmgcfghhfpdhlfmclijiaenbjcolch).
+**Version 3.0.8** recognizes Jira tickets under both `/jira/browse/KEY` and `/browse/KEY`. Settings let you select the numeric mapping field by name. The version approved by Google is available in the [Chrome Web Store](https://chromewebstore.google.com/detail/dddmgcfghhfpdhlfmclijiaenbjcolch).
+
+The prefilled issue key is sufficient to start the timer even when a description is required. In classic view, subtask columns adapt to the available width.
 
 For an issue with an incomplete Jira mapping, the dialog can suggest the last project and service returned by MOCO for that issue. Both must match the current project catalog and any available Jira IDs. The suggestion remains editable. Classic appearance opens long descriptions and subtask lists on display and adds a subtle border around the description and the comment thread.
 
@@ -85,7 +87,7 @@ The AB3 eye belongs to this fork. When the original eye is also visible, ours ap
 
 ## Distribution and security
 
-This repository contains the ready-to-install extension (`Chrome/` and `moco-jira-connector-3.0.7.zip`), documentation, privacy policy and license. Tests, fixtures, development files and internal verification logs are not published here. The extension JavaScript is included in the shipped bundles. The plugin ZIP contains no tests or credentials.
+This repository contains the ready-to-install extension (`Chrome/` and `moco-jira-connector-3.0.8.zip`), documentation, privacy policy and license. Tests, fixtures, development files and internal verification logs are not published here. The extension JavaScript is included in the shipped bundles. The plugin ZIP contains no tests or credentials.
 
 Manifest V3, locally bundled code, no remotely executed code. Users enter their own personal MOCO key during setup in their own browser. Security checks find known issues; they cannot guarantee vulnerability-free software. Never post personal keys or customer data in public issues. [Report vulnerabilities privately](SECURITY.md).
 
